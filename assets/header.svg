@@ -1,0 +1,230 @@
+<svg width="1200" height="380" viewBox="0 0 1200 380"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <!-- Background -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b14"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#06111f"/>
+    </linearGradient>
+
+    <!-- Blue gradient -->
+    <linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f6feb"/>
+      <stop offset="50%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#1f6feb"/>
+    </linearGradient>
+
+    <!-- Glow -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Grid -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40"
+            fill="none"
+            stroke="#1f6feb"
+            stroke-opacity="0.08"
+            stroke-width="1"/>
+    </pattern>
+  </defs>
+
+
+  <!-- Background -->
+  <rect width="1200" height="380" fill="url(#bg)"/>
+
+  <!-- Grid -->
+  <rect width="1200" height="380" fill="url(#grid)"/>
+
+
+  <!-- Decorative frame -->
+  <path d="
+    M30 25
+    H1170
+    L1185 40
+    V340
+    L1170 355
+    H30
+    L15 340
+    V40
+    Z"
+    fill="none"
+    stroke="url(#blue)"
+    stroke-width="2"/>
+
+
+  <!-- Circuit lines LEFT -->
+  <g stroke="#1f6feb" stroke-width="1.5" fill="none" opacity="0.8">
+
+    <path d="M45 90 H170 L200 120 H290"/>
+    <path d="M45 145 H120 L145 170 H230"/>
+    <path d="M45 250 H160 L190 220 H270"/>
+
+    <circle cx="170" cy="90" r="4" fill="#58a6ff"/>
+    <circle cx="120" cy="145" r="4" fill="#58a6ff"/>
+    <circle cx="160" cy="250" r="4" fill="#58a6ff"/>
+
+  </g>
+
+
+  <!-- Circuit lines RIGHT -->
+  <g stroke="#1f6feb" stroke-width="1.5" fill="none" opacity="0.8">
+
+    <path d="M930 90 H1030 L1060 60 H1150"/>
+    <path d="M910 145 H1000 L1030 175 H1150"/>
+    <path d="M920 260 H1030 L1060 230 H1150"/>
+
+    <circle cx="1030" cy="90" r="4" fill="#58a6ff"/>
+    <circle cx="1000" cy="145" r="4" fill="#58a6ff"/>
+    <circle cx="1030" cy="260" r="4" fill="#58a6ff"/>
+
+  </g>
+
+
+  <!-- Terminal -->
+  <g font-family="monospace" font-size="16">
+
+    <text x="55" y="65" fill="#58a6ff">
+      user@HS:~$
+    </text>
+
+    <text x="155" y="65" fill="#c9d1d9">
+      whoami
+    </text>
+
+    <text x="55" y="88" fill="#58a6ff">
+      H.S
+    </text>
+
+    <text x="55" y="115" fill="#58a6ff">
+      user@HS:~$
+    </text>
+
+    <text x="155" y="115" fill="#c9d1d9">
+      status
+    </text>
+
+    <text x="55" y="140" fill="#58a6ff">
+      &gt; Always Learning_
+    </text>
+
+  </g>
+
+
+  <!-- Central glow -->
+  <circle cx="600" cy="155" r="100"
+          fill="#1f6feb"
+          opacity="0.08"
+          filter="url(#glow)"/>
+
+
+  <!-- Central rings -->
+  <g fill="none" stroke="#1f6feb" opacity="0.35">
+
+    <circle cx="600" cy="155" r="105"
+            stroke-width="1"/>
+
+    <circle cx="600" cy="155" r="120"
+            stroke-width="1"
+            stroke-dasharray="5 12"/>
+
+    <circle cx="600" cy="155" r="135"
+            stroke-width="1"
+            stroke-dasharray="2 18"/>
+
+  </g>
+
+
+  <!-- H.S -->
+  <text x="600"
+        y="180"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="110"
+        font-weight="700"
+        letter-spacing="8"
+        fill="#ffffff"
+        filter="url(#glow)">
+    H.S
+  </text>
+
+
+  <!-- Main separator -->
+  <line x1="390" y1="215"
+        x2="810" y2="215"
+        stroke="url(#blue)"
+        stroke-width="2"/>
+
+  <circle cx="600" cy="215"
+          r="5"
+          fill="#58a6ff"
+          filter="url(#glow)"/>
+
+
+  <!-- Identity -->
+  <text x="600"
+        y="250"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="18"
+        letter-spacing="3"
+        fill="#c9d1d9">
+
+    IT STUDENT • CYBERSECURITY • AI
+
+  </text>
+
+
+  <!-- Tagline -->
+  <text x="600"
+        y="285"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="15"
+        letter-spacing="4"
+        fill="#58a6ff">
+
+    [ ALWAYS LEARNING ]
+
+  </text>
+
+
+  <!-- Bottom decoration -->
+  <path d="M420 320 H550 L565 335 H635 L650 320 H780"
+        fill="none"
+        stroke="url(#blue)"
+        stroke-width="2"/>
+
+  <circle cx="600" cy="320"
+          r="4"
+          fill="#58a6ff"
+          filter="url(#glow)"/>
+
+
+  <!-- Lock icon -->
+  <g transform="translate(1090 270)"
+     fill="none"
+     stroke="#58a6ff"
+     stroke-width="3">
+
+    <rect x="0" y="20"
+          width="35"
+          height="30"
+          rx="4"/>
+
+    <path d="M8 20 V10
+             C8 0 27 0 27 10
+             V20"/>
+
+    <circle cx="17.5" cy="34"
+            r="3"/>
+
+  </g>
+
+</svg>
