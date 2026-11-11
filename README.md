@@ -42,9 +42,6 @@
 
 <p align="center">
   <a href="https://blyppo.vercel.app"><img src="./assets/card-blyppo.svg" width="49%" alt="Blyppo — course notes in, AI-written quizzes and spaced-repetition flashcards out. Live, beta."></a>
-  <a href="https://herimihaja-steevy.vercel.app"><img src="./assets/card-portfolio.svg" width="49%" alt="Portfolio — editorial, bilingual, with a native WebGL2 H•S monogram. Live."></a>
-</p>
-<p align="center">
   <a href="https://zahavania.vercel.app"><img src="./assets/card-zahavania.svg" width="49%" alt="Zahavan’ia — claim-by-claim fact-checking for journalists in Madagascar. FANILO hackathon, 6th place."></a>
 </p>
 
@@ -56,7 +53,6 @@
 </picture>
 
 <p align="center">
-  <a href="https://herimihaja-steevy.vercel.app"><img src="./assets/btn-portfolio.svg" height="52" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/hs-9a062a3a8"><img src="./assets/btn-linkedin.svg" height="52" alt="LinkedIn"></a>
   <a href="mailto:steevyherimihaja@gmail.com"><img src="./assets/btn-email.svg" height="52" alt="Email"></a>
 </p>
