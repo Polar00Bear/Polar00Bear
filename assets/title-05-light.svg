@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="05 — SIGNAL">
+<style>.m { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.r { animation: grow 2.4s cubic-bezier(.2,.8,.2,1) backwards; transform-origin: left; transform-box: fill-box; }
+@keyframes grow { from { transform: scaleX(0); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<text x="0" y="42" class="m" font-size="15" fill="#CC0000" letter-spacing="2">[05]</text>
+<line x1="56" y1="37" x2="104" y2="37" stroke="#CC0000" stroke-width="1.5"/>
+<text x="126" y="44" class="m" font-size="22" font-weight="600" fill="#0A1630" letter-spacing="8">SIGNAL</text>
+<line class="r" x1="273" y1="37" x2="1198" y2="37" stroke="#C9D3E0"/>
+<circle cx="1196" cy="37" r="3" fill="#CC0000"/>
+</svg>

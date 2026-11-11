@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="161" height="52" viewBox="0 0 161 52" role="img" aria-label="PORTFOLIO">
+<style>.m { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.gl { animation: breathe 3.2s ease-in-out infinite; }
+@keyframes breathe { 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect class="gl" x="4" y="4" width="153" height="44" rx="24" fill="none" stroke="#FF0000" stroke-width="6" opacity=".25"/><rect x="6" y="6" width="149" height="40" rx="20" fill="#CC0000" stroke="#FF0000"/>
+<text x="28" y="31.0" class="m" font-size="14" fill="#F5F7FA" letter-spacing="1.5">PORTFOLIO</text>
+<text x="135" y="31.0" text-anchor="end" class="m" font-size="14" fill="#F5F7FA">↗</text>
+</svg>

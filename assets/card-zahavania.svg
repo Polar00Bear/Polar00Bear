@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="300" viewBox="0 0 580 300" role="img" aria-label="Zahavan’ia — Claim-by-claim fact-checking for journalists in Madagascar. Sourced, never a true / false verdict.">
+<style>.m { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; } .s { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.dot { animation: pulse 2.6s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .35; } }
+.scan { animation: scan 9s cubic-bezier(.7,0,.3,1) infinite; }
+@keyframes scan { 0%, 70% { transform: translateX(-580px); } 100% { transform: translateX(580px); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs><pattern id="grid" width="29" height="29" patternUnits="userSpaceOnUse"><path d="M29 0H0V29" fill="none" stroke="#B8C7D9" stroke-opacity=".045"/></pattern><filter id="g" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="sl" x1="0" x2="1"><stop offset="0" stop-color="#FF0000" stop-opacity="0"/><stop offset=".5" stop-color="#FF3838" stop-opacity=".9"/><stop offset="1" stop-color="#FF0000" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="580" height="300" rx="14"/></clipPath></defs>
+<rect x=".5" y=".5" width="579" height="299" rx="14" fill="#050B18" stroke="#11214A"/><rect x=".5" y=".5" width="579" height="299" rx="14" fill="url(#grid)"/><path d="M10 28V10H28" stroke="#FF0000" stroke-width="1.5" fill="none" opacity=".85"/><path d="M570 28V10H552" stroke="#FF0000" stroke-width="1.5" fill="none" opacity=".85"/><path d="M10 272V290H28" stroke="#FF0000" stroke-width="1.5" fill="none" opacity=".85"/><path d="M570 272V290H552" stroke="#FF0000" stroke-width="1.5" fill="none" opacity=".85"/>
+<g clip-path="url(#c)"><rect class="scan" x="0" y="298" width="580" height="2" fill="url(#sl)"/></g>
+<text x="32" y="56" class="m" font-size="13" fill="#FF4D4D" letter-spacing="2">03</text>
+<line x1="64" y1="52" x2="92" y2="52" stroke="#FF0000" stroke-width="1.2"/>
+<text x="104" y="56" class="m" font-size="12" fill="#6F819B" letter-spacing="2.5">AI · HACKATHON</text>
+<text x="32" y="108" class="s" font-size="38" font-weight="800" fill="#F5F7FA" letter-spacing="-1">Zahavan’ia</text>
+<text x="32" y="150" class="s" font-size="16" fill="#B8C7D9">Claim-by-claim fact-checking for journalists in Madagascar.</text><text x="32" y="174" class="s" font-size="16" fill="#B8C7D9">Sourced, never a true / false verdict.</text>
+<rect x="32.0" y="210" width="70.4" height="24" rx="4" fill="#0A1630" stroke="#11214A"/><text x="42.0" y="226.5" class="m" font-size="12" fill="#B8C7D9">Next.js</text><rect x="110.4" y="210" width="92.0" height="24" rx="4" fill="#0A1630" stroke="#11214A"/><text x="120.4" y="226.5" class="m" font-size="12" fill="#B8C7D9">TypeScript</text><rect x="210.4" y="210" width="77.6" height="24" rx="4" fill="#0A1630" stroke="#11214A"/><text x="220.4" y="226.5" class="m" font-size="12" fill="#B8C7D9">Supabase</text><rect x="296.0" y="210" width="92.0" height="24" rx="4" fill="#0A1630" stroke="#11214A"/><text x="306.0" y="226.5" class="m" font-size="12" fill="#B8C7D9">OpenRouter</text>
+<circle class="dot" cx="38" cy="270" r="4" fill="#FF3838" filter="url(#g)"/>
+<text x="52" y="274" class="m" font-size="12" fill="#F5F7FA" letter-spacing="1.5">LIVE · FANILO 6TH</text>
+<text x="548" y="274" text-anchor="end" class="m" font-size="12" fill="#FF4D4D" letter-spacing="1.5">zahavania.vercel.app</text>
+</svg>

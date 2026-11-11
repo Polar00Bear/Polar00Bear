@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Always learning. Always building.">
+<style>.m { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.sweep { animation: sw 6s cubic-bezier(.6,0,.4,1) infinite; }
+@keyframes sw { 0% { transform: translateX(-300px); } 100% { transform: translateX(1200px); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs><filter id="g" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#FF0000" stop-opacity="0"/><stop offset=".5" stop-color="#FF3838"/><stop offset="1" stop-color="#FF0000" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="90"/></clipPath></defs>
+<line x1="0" y1="24" x2="1200" y2="24" stroke="#4A5B75" stroke-opacity=".35"/>
+<g clip-path="url(#c)"><rect class="sweep" x="0" y="23" width="300" height="2" fill="url(#s)" filter="url(#g)"/></g>
+<text x="600.0" y="66" text-anchor="middle" class="m" font-size="13" fill="#4A5B75" letter-spacing="4">ALWAYS LEARNING <tspan fill="#CC0000">•</tspan> ALWAYS BUILDING</text>
+</svg>
