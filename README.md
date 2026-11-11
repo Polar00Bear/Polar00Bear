@@ -46,7 +46,6 @@
 </p>
 <p align="center">
   <a href="https://zahavania.vercel.app"><img src="./assets/card-zahavania.svg" width="49%" alt="Zahavan’ia — claim-by-claim fact-checking for journalists in Madagascar. FANILO hackathon, 6th place."></a>
-  <a href="https://herimihaja-steevy.vercel.app/projects"><img src="./assets/card-workshop.svg" width="49%" alt="In the workshop — DealMG and Gestock, private repositories in development."></a>
 </p>
 
 <br>
