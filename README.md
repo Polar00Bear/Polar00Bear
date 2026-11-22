@@ -43,6 +43,7 @@
 <p align="center">
   <a href="https://blyppo.vercel.app"><img src="./assets/card-blyppo.svg" width="49%" alt="Blyppo — course notes in, AI-written quizzes and spaced-repetition flashcards out. Live, beta."></a>
   <a href="https://zahavania.vercel.app"><img src="./assets/card-zahavania.svg" width="49%" alt="Zahavan’ia — claim-by-claim fact-checking for journalists in Madagascar. FANILO hackathon, 6th place."></a>
+  <a href="https://gestock-demo.onrender.com"><img src="./assets/card-gestock.svg" width="49%" alt="Gestock — inventory management for Malagasy SMEs. Offline-first React PWA, Express + PostgreSQL."></a>
 </p>
 
 <br>
