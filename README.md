@@ -1,4 +1,6 @@
-<h1 align="center">Hey 👋 I'm Herimihaja Steevy</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Herimihaja Steevy</h1>
+
+<img src="assets/banner.svg" alt="Banner" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Cybersecurity+%26+Pentesting;AI+%26+Agents+Security;Java+%7C+Python+%7C+C;Learning+every+day" alt="Typing SVG" />
